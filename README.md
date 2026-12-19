@@ -1,16 +1,72 @@
-# React + Vite
+👥 UserHub – React Data Fetching Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Project Overview
 
-Currently, two official plugins are available:
+UserHub is a React application that fetches user information from an external API and displays it in a clean and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Features
 
-## React Compiler
+- Fetch user data using REST API.
+- Display user information in cards.
+- Loading indicator while fetching data.
+- Error handling with retry option.
+- Search users by name.
+- Refresh button to reload user data.
+- Display email, phone, city, company, and website.
+- Responsive and professional user interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- CSS
+- HTML
+- Vite
+- Fetch API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🌐 API Used
+
+https://jsonplaceholder.typicode.com/users
+
+⚙️ Installation and Setup
+
+1. Clone the repository:
+   
+   "git clone https://github.com/poonam-kewat608/task03-data-fetching.git"
+
+2. Open the project folder:
+   
+   "cd task03-data-fetching"
+
+3. Install dependencies:
+   
+   "npm install"
+
+4. Start the development server:
+   
+   "npm run dev"
+
+5. Open the local URL displayed in the terminal.
+
+📂 Project Structure
+
+- public/
+- src/
+  - assets/
+  - App.jsx
+  - App.css
+  - index.css
+  - main.jsx
+- index.html
+- package.json
+- README.md
+
+👩‍💻 Author
+
+Poonam Kewat
+
+GitHub: https://github.com/poonam-kewat608
+
+📄 License
+
+This project is created for educational and learning purposes.
